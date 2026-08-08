@@ -1,0 +1,15 @@
+{
+  "name": "performance-load-testing",
+  "version": "1.0.0",
+  "description": "Front-end performance testing (Core Web Vitals via Playwright) combined with back-end load testing (k6), targeting saucedemo.com and a public REST API.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "load:smoke": "k6 run load/api-load-test.js -e SCENARIO=smoke",
+    "load:stress": "k6 run load/api-load-test.js -e SCENARIO=stress"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.47.0"
+  }
+}
